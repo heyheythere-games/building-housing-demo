@@ -1,12 +1,13 @@
-# Building & Housing System: playable demo
+# Building & Housing System · Windows demo
 
-Play the demo of **Building & Housing System**, an Unreal Engine plugin by heyheythere, before you buy it.
+Place a foundation, add walls and stairs, then try the building plans.
 
 ## Download
 
-- [Latest release](../../releases/latest): `BuildingDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `BuildingDemo.exe`.
-- The demo shows the plugin's version 1.0.0, the same one sold on Fab.
+[Get the 64-bit Windows demo](https://github.com/heyheythere-games/building-housing-demo/releases/latest) for Windows 10 or 11.
+Extract **BuildingDemo-Win64.zip** and run **BuildingDemo.exe**.
+
+This demo shows version 1.1.0. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
@@ -34,5 +35,4 @@ Play the demo of **Building & Housing System**, an Unreal Engine plugin by heyhe
 
 ## More
 
-- Guide: https://heyheythere.com/docs/building-housing/
-- Support: spyridwn.pd@gmail.com
+[Illustrated guide](https://heyheythere.com/docs/building-housing/) · [Support](mailto:spyridwn.pd@gmail.com)
