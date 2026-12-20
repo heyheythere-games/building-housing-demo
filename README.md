@@ -35,4 +35,4 @@ This demo shows version 1.1.0. The version available on Fab may differ while upd
 
 ## More
 
-[Illustrated guide](https://heyheythere.com/docs/building-housing/) · [Support](mailto:spyridwn.pd@gmail.com)
+[Get it on Fab](https://www.fab.com/listings/81c502c8-36ff-4cce-a447-512dcdb33fa7) · [Illustrated guide](https://heyheythere.com/docs/building-housing/) · [Support](mailto:spyridwn.pd@gmail.com)
