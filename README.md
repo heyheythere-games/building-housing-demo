@@ -7,7 +7,7 @@ Place a foundation, add walls and stairs, then try the building plans.
 [Get the 64-bit Windows demo](https://github.com/heyheythere-games/building-housing-demo/releases/latest) for Windows 10 or 11.
 Extract **BuildingDemo-Win64.zip** and run **BuildingDemo.exe**.
 
-This demo shows version 1.1.0. The version available on Fab may differ while updates are under review.
+This demo shows version 1.2.0. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
